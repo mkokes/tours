@@ -27,6 +27,7 @@ const navItems = [
   { href: `${MAIN_SITE}/about`, label: "About" },
   { href: `${MAIN_SITE}/experience`, label: "Experience" },
   { href: `${MAIN_SITE}/projects`, label: "Projects" },
+  { href: `${MAIN_SITE}/workflow`, label: "Workflow" },
   { href: "/", label: "Tours", tours: true },
   { href: `${MAIN_SITE}/contact`, label: "Contact" },
 ];
